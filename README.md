@@ -1,20 +1,19 @@
 <h1 align="center">Hi there, I'm Samrin 👋</h1>
-<h3 align="center">Aspiring Java Backend Developer | Building in Public | 0 → MNC Job</h3>
+<h3 align="center">Aspiring Java Backend Developer | Learning Spring Boot, MySQL &amp; AWS | DSA in Java | Building Real Projects | Open to Internships &amp; Entry-Level Roles</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Java+%2B+HTML%2FCSS%2FJS%2FPython+base+ready;Learning+Spring+Boot+%2B+AWS;250%2B+LeetCode+in+progress;Target%3A+Java+Backend+Developer+%40+MNC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Aspiring+Java+Backend+Developer;Learning+Spring+Boot%2C+MySQL+%26+AWS;Practising+DSA+in+Java;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🎯 About Me
 
-- 🌱 Currently in **Phase 1: Java OOP mastery + Communication foundation** (Month 0–4)
-- 💻 Learning **Core Java, DSA, Spring Boot, AWS** step by step
-- 🗣️ Also building **spoken & technical English** alongside coding, daily practice
-- 🤖 Using AI tools (GitHub Copilot, ChatGPT/Claude, Cursor IDE, Notion AI) to accelerate learning
-- 🎯 **Goal:** Java Backend Developer role (TCS / Infosys / Wipro / Amazon / Flipkart) — 6–20 LPA
-- 🚀 **Long term:** AI/ML Engineer / Tech Lead / Senior Dev (30+ LPA) in 2–3 years
+- 💻 Learning **Spring Boot, MySQL and AWS** to build backend applications
+- 🧩 Practising **Data Structures & Algorithms in Java**
+- 🏗️ Building real projects to apply what I learn
+- 🗣️ Improving spoken and technical English alongside coding
+- 🤝 **Open to internships and entry-level Java backend roles**
 
 ---
 
@@ -77,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Samrin-Khan-dev&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=Samrin-Khan-dev&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -89,14 +88,9 @@
 
 ---
 
-### 📈 Current Focus (This Week)
+### 📈 Current Focus
 
-```
-Week: [X]
-Java Topic: ___________
-English Task: ___________
-Status: 🔥 In Progress
-```
+Core Java OOP · DSA in Java · Spring Boot · MySQL
 
 ---
 
@@ -106,5 +100,3 @@ Status: 🔥 In Progress
 <a href="https://www.linkedin.com/in/samrin-khan-3a46ba385/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:samrin6622@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
-
-
